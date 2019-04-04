@@ -1,0 +1,1 @@
+Började lite och började kolla vad jag ska koda nästa lektion
